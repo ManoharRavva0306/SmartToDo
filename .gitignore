@@ -1,0 +1,23 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration containing API keys
+config/gemini.php
+config/config.php
+
+# Dependencies
+vendor/
+
+# User uploads
+uploads/*
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

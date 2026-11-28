@@ -1,0 +1,264 @@
+/* =========================================================
+   SMARTTODO DESIGN TOKENS & GLOBAL BASE
+   Palette: Deep Charcoal Teal (#22333B), Sage (#5E8B7E), Warm Sand (#C7A17A)
+   ========================================================= */
+
+:root {
+    --bg: #f4f3ef;
+    --surface: #ffffff;
+    --surface-2: #f8f7f3;
+    --surface-3: #eceae3;
+
+    --text: #22333b;
+    --heading: #18252b;
+    --text-secondary: #43565e;
+    --text-muted: #64757d;
+
+    --border: #e1ded5;
+    --border-strong: #cbc6ba;
+
+    --input-bg: #ffffff;
+    --input-text: #22333b;
+
+    --primary: #5e8b7e;
+    --primary-hover: #4b7468;
+    --primary-text: #3d6358;
+    --primary-soft: rgba(94, 139, 126, 0.14);
+    --primary-border: rgba(94, 139, 126, 0.36);
+
+    --accent: #c7a17a;
+    --accent-hover: #b48c64;
+    --accent-text: #856039;
+    --accent-soft: rgba(199, 161, 122, 0.18);
+    --accent-border: rgba(199, 161, 122, 0.42);
+
+    --success: #4a8b6f;
+    --success-soft: #eaf4ef;
+    --success-text: #2f644d;
+    --success-border: #b8dac9;
+
+    --warning: #b8844c;
+    --warning-soft: #fbf4ea;
+    --warning-text: #845929;
+    --warning-border: #ebd1b3;
+
+    --danger: #c65353;
+    --danger-soft: #fdf0f0;
+    --danger-text: #9d3434;
+    --danger-border: #f4c7c7;
+
+    --info: #4b7b8f;
+    --info-soft: #eef5f8;
+    --info-text: #335c6d;
+    --info-border: #c2dae4;
+
+    --sidebar-bg: #22333b;
+    --sidebar-border: #2f454f;
+    --sidebar-heading: #f7f6f2;
+    --sidebar-text: #c2cfd4;
+    --sidebar-muted: #93a6ad;
+    --sidebar-hover-bg: rgba(255, 255, 255, 0.08);
+    --sidebar-active-bg: rgba(94, 139, 126, 0.28);
+    --sidebar-active-text: #ffffff;
+    --sidebar-card-bg: rgba(255, 255, 255, 0.06);
+
+    --shadow-xs: 0 1px 2px rgba(34, 51, 59, 0.05);
+    --shadow-sm: 0 2px 10px rgba(34, 51, 59, 0.06);
+    --shadow-md: 0 10px 28px rgba(34, 51, 59, 0.1);
+    --shadow-lg: 0 24px 60px rgba(24, 37, 43, 0.22);
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 16px;
+}
+
+html.dark-theme {
+    color-scheme: dark;
+
+    --bg: #152026;
+    --surface: #1c2b32;
+    --surface-2: #22333b;
+    --surface-3: #2b404a;
+
+    --text: #f1f0ec;
+    --heading: #ffffff;
+    --text-secondary: #cad4d8;
+    --text-muted: #93a4ab;
+
+    --border: #2d414b;
+    --border-strong: #3e5763;
+
+    --input-bg: #152026;
+    --input-text: #f1f0ec;
+
+    --primary: #5e8b7e;
+    --primary-hover: #709f91;
+    --primary-text: #90c2b3;
+    --primary-soft: rgba(94, 139, 126, 0.2);
+    --primary-border: rgba(94, 139, 126, 0.44);
+
+    --accent: #c7a17a;
+    --accent-hover: #d4b28f;
+    --accent-text: #e2c2a0;
+    --accent-soft: rgba(199, 161, 122, 0.18);
+    --accent-border: rgba(199, 161, 122, 0.38);
+
+    --success: #67ad8f;
+    --success-soft: rgba(94, 139, 126, 0.2);
+    --success-text: #9bd1ba;
+    --success-border: rgba(94, 139, 126, 0.42);
+
+    --warning: #c7a17a;
+    --warning-soft: rgba(199, 161, 122, 0.18);
+    --warning-text: #e3c4a3;
+    --warning-border: rgba(199, 161, 122, 0.36);
+
+    --danger: #e07a7a;
+    --danger-soft: rgba(224, 122, 122, 0.16);
+    --danger-text: #f4a8a8;
+    --danger-border: rgba(224, 122, 122, 0.34);
+
+    --info: #78adc2;
+    --info-soft: rgba(120, 173, 194, 0.16);
+    --info-text: #a6cedd;
+    --info-border: rgba(120, 173, 194, 0.34);
+
+    --sidebar-bg: #18252b;
+    --sidebar-border: #2a3d46;
+    --sidebar-heading: #ffffff;
+    --sidebar-text: #c2cfd4;
+    --sidebar-muted: #8fa2aa;
+    --sidebar-hover-bg: rgba(255, 255, 255, 0.07);
+    --sidebar-active-bg: rgba(94, 139, 126, 0.28);
+    --sidebar-active-text: #ffffff;
+    --sidebar-card-bg: rgba(255, 255, 255, 0.05);
+
+    --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.25);
+    --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.28);
+    --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.38);
+    --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.56);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+    color: inherit;
+}
+
+a {
+    color: inherit;
+}
+
+svg {
+    display: block;
+}
+
+/* =========================================================
+   SCROLLBARS
+   ========================================================= */
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--border-strong);
+    border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--text-muted);
+}
+
+/* =========================================================
+   TOAST NOTIFICATIONS
+   ========================================================= */
+
+.toast-container {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 5000;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 360px;
+    pointer-events: none;
+}
+
+.toast {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 16px;
+    border-radius: 12px;
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-md);
+    font-size: 13px;
+    font-weight: 500;
+    pointer-events: auto;
+    animation: toastSlideIn 0.2s ease;
+}
+
+.toast.toast-success {
+    border-color: var(--success-border);
+}
+
+.toast.toast-error {
+    border-color: var(--danger-border);
+}
+
+.toast-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    background: var(--primary);
+}
+
+.toast.toast-success .toast-dot {
+    background: var(--success);
+}
+
+.toast.toast-error .toast-dot {
+    background: var(--danger);
+}
+
+@keyframes toastSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

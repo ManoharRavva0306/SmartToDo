@@ -1,0 +1,229 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px 16px;
+    color: #22333b;
+    background:
+        radial-gradient(circle at 14% 18%, rgba(94, 139, 126, 0.3), transparent 46%),
+        radial-gradient(circle at 86% 84%, rgba(199, 161, 122, 0.24), transparent 46%),
+        linear-gradient(155deg, #19262c 0%, #22333b 52%, #2b424c 100%);
+    -webkit-font-smoothing: antialiased;
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 430px;
+}
+
+.auth-card {
+    padding: 36px 34px;
+    background: #fcfcfa;
+    border: 1px solid rgba(225, 222, 213, 0.85);
+    border-radius: 20px;
+    box-shadow: 0 24px 60px rgba(15, 24, 28, 0.38);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+    margin-bottom: 24px;
+}
+
+.logo-icon {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    background: linear-gradient(135deg, #22333b, #5e8b7e);
+    color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 18px rgba(34, 51, 59, 0.25);
+}
+
+.logo-icon svg {
+    width: 21px;
+    height: 21px;
+}
+
+.logo h1 {
+    font-size: 22px;
+    font-weight: 750;
+    letter-spacing: -0.4px;
+    color: #22333b;
+}
+
+.auth-card h2 {
+    text-align: center;
+    font-size: 22px;
+    font-weight: 700;
+    color: #18252b;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #64757d;
+    font-size: 14px;
+    margin-bottom: 26px;
+}
+
+.input-group {
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #22333b;
+}
+
+.input-wrapper {
+    position: relative;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d5d0c5;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #22333b;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.input-wrapper input {
+    padding-right: 44px;
+}
+
+.input-group input::placeholder {
+    color: #93a4ab;
+}
+
+.input-group input:focus {
+    border-color: #5e8b7e;
+    box-shadow: 0 0 0 3px rgba(94, 139, 126, 0.18);
+}
+
+.toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 30px;
+    height: 30px;
+    border: 0;
+    border-radius: 7px;
+    background: transparent;
+    color: #64757d;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+}
+
+.toggle-password:hover {
+    background: #efede7;
+    color: #22333b;
+}
+
+.toggle-password svg {
+    width: 17px;
+    height: 17px;
+}
+
+.input-hint {
+    margin-top: 6px;
+    font-size: 12px;
+    color: #64757d;
+}
+
+.auth-button {
+    width: 100%;
+    padding: 13px 16px;
+    margin-top: 4px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #22333b, #2f4651);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 650;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(34, 51, 59, 0.25);
+    transition: background 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.auth-button:hover:not(:disabled) {
+    background: linear-gradient(135deg, #4b7468, #5e8b7e);
+    transform: translateY(-1px);
+    box-shadow: 0 8px 22px rgba(94, 139, 126, 0.28);
+}
+
+.auth-button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.auth-message {
+    margin-top: 14px;
+    min-height: 20px;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 500;
+    color: #43565e;
+    border-radius: 9px;
+}
+
+.auth-message.error {
+    padding: 10px 12px;
+    background: #fdf0f0;
+    border: 1px solid #f4c7c7;
+    color: #9d3434;
+}
+
+.auth-message.success {
+    padding: 10px 12px;
+    background: #eaf4ef;
+    border: 1px solid #b8dac9;
+    color: #2f644d;
+}
+
+.auth-footer {
+    text-align: center;
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid #e1ded5;
+    font-size: 13.5px;
+    color: #64757d;
+}
+
+.auth-footer a {
+    color: #4b7468;
+    text-decoration: none;
+    font-weight: 650;
+    margin-left: 4px;
+}
+
+.auth-footer a:hover {
+    color: #22333b;
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .auth-card {
+        padding: 28px 22px;
+    }
+}
